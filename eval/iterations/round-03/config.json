@@ -1,0 +1,8 @@
+{
+  "parent_round": "round-02",
+  "target_question": "Q2",
+  "change": "Add protocol-aware baseline alignment and require material comparison exceptions and precise settings evidence",
+  "evidence": "Q2 failed on five and was the sole blocker on four. D02 Table 1 selection columns, D11 Tables 3 and 11 metric-dependent ordering, and D20 Table 1 task-specific reversal illustrate distinct omissions.",
+  "expected": "Reduce conflation of baseline variants, missed comparison exceptions, and incomplete citations",
+  "side_effect": "Baseline detail can increase answer length or duplicate the claim-evidence answer"
+}

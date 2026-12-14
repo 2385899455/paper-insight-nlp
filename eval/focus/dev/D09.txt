@@ -1,0 +1,3 @@
+论文：D09
+Q4 指定设计：对候选摘要进行对比学习并重排序。
+Q5–Q6 指定主张：SimCLS 能提高 CNN/DailyMail 上基于 BART 系统的 ROUGE-1。

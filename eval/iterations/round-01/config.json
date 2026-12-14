@@ -1,0 +1,8 @@
+{
+  "parent_round": "round-00",
+  "target_question": "Q1",
+  "change": "Require source-anchored descriptions of the defining method mechanism and distinguish training from inference",
+  "evidence": "Five papers had Q1 as their sole blocker: D01, D03, D08, D13, D18. Representative evidence: D03 section 4 equation 5; D08 sections 2.2 and 5.1; D13 section 2.4 equations 2-6; D18 section 4 link-score definition.",
+  "expected": "Fewer omissions of the defining objective, pair construction, or scoring mechanism",
+  "side_effect": "May overemphasize method detail or length at the expense of the six-question answer"
+}

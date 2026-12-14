@@ -1,0 +1,33 @@
+{
+  "source_round": "round-03",
+  "source_skill": "agent/supplemental/iterations/round-03/.agents/skills/paper-insight",
+  "final_skill": "final/supplemental/.agents/skills/paper-insight",
+  "skill_sha256": {
+    "agents/openai.yaml": "431eee57161cca43eb88b9d26f0b84329904f14c14f84a0f05a55d5f47e03f04",
+    "LICENSE": "498d9bf361f5d941da86af34e9c0b473d8879e3c3fcc7119e8943f04972718c9",
+    "references/citation-chaining.md": "ffc1d347f95cf2f21e27d5f7b7c87f46a4969533cde089aa9f1f1f04ca45b50f",
+    "references/domain-checklists.md": "65d12e41da17394895a864c4f319cd0f532ca4924042a2902110bce022d2bc5c",
+    "references/literature-map.md": "3776bb45db86c440383b06b22506512dbca93fea08da2448760d7a52f837feb1",
+    "references/output-templates.md": "ffd47d2f6d1b6ef7d6239ea49c76fd87cc7c058621ffaf1582ce551cbf31c337",
+    "references/reproducibility.md": "6e7e951b50df5bdf8d647e3f45ae0d22a45f020865c436f04e98b54d688d7c48",
+    "references/research-workflows.md": "2ad2908555a75e655ab822781823eb5ebe385d7159560065146ed1b82ae0a770",
+    "SKILL.md": "1915b83ef24b10385a57fa6a1a9339ee320b625370104da93557354d6f1a4928"
+  },
+  "decision_sha256": "9c11ef42ddbb24d7b6d612f88a1d0d2aecf69ec68347c8adb14101ddc3f52953",
+  "model": "openai/gpt-6.2-sol",
+  "effort": "medium",
+  "rubric_sha256": "1db6092c95c690766d3a04c1be7e2c22e4b138380bfe39bd4c935fa7403679fa",
+  "gate_sha256": "1deb5387f98e085e0de55c3b4bb64dc23d29a094a7b900174d62d29f33bb4506",
+  "comparison": "exploratory retest of previously viewed T01-T20",
+  "tracked_errors": [
+    "unsupported_assertion",
+    "over_refusal",
+    "omission",
+    "other"
+  ],
+  "side_effects": [
+    "new item errors",
+    "generation tokens",
+    "generation latency"
+  ]
+}

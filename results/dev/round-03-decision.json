@@ -1,0 +1,44 @@
+{
+  "decision": "freeze",
+  "target_question": null,
+  "below_question_floor": [],
+  "question_means": {
+    "Q1": 9.279166666666667,
+    "Q2": 9.241666666666667,
+    "Q3": 9.591666666666667,
+    "Q4": 9.491666666666667,
+    "Q5": 9.727777777777778,
+    "Q6": 9.891666666666667
+  },
+  "mean": 9.537268518518518,
+  "exact_question_means": {
+    "Q1": "2227/240",
+    "Q2": "1109/120",
+    "Q3": "1151/120",
+    "Q4": "1139/120",
+    "Q5": "1751/180",
+    "Q6": "1187/120"
+  },
+  "exact_mean": "41201/4320",
+  "mean_floor": 8.5,
+  "question_floor": 8.0,
+  "passed_papers": 16,
+  "total_papers": 20,
+  "min_passed_papers": 14,
+  "failed_papers_by_question": {
+    "Q1": 2,
+    "Q2": 1,
+    "Q3": 1,
+    "Q4": 2,
+    "Q5": 0,
+    "Q6": 0
+  },
+  "sole_blocker_papers": {
+    "Q1": 1,
+    "Q2": 0,
+    "Q3": 1,
+    "Q4": 1,
+    "Q5": 0,
+    "Q6": 0
+  }
+}

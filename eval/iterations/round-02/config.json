@@ -1,0 +1,8 @@
+{
+  "parent_round": "round-01",
+  "target_question": "Q1",
+  "change": "Replace the general Q1 hint with a two-source check and a self-contained answer that covers the defining mechanism",
+  "evidence": "Q1 failed on seven papers and was the sole blocker on five. D02 section 3 states the scale, D03 section 4 equation 5 lists negative sources, D06 abstract and introduction motivate retrieval, and D18 section 4 defines the link-score components.",
+  "expected": "More complete coverage of defining ingredients and more precise citations without expanding beyond three sentences",
+  "side_effect": "Dense method detail may crowd out the research question or scope"
+}

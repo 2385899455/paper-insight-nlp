@@ -1,0 +1,3 @@
+论文：D01
+Q4 指定设计：预训练中的下一句预测（Next Sentence Prediction, NSP）。
+Q5–Q6 指定主张：BERT 在 SQuAD v1.1 测试集的 F1 超过此前最佳系统。
